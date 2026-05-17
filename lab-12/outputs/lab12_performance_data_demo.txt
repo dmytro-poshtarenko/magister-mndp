@@ -1,0 +1,5 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-12/performance_data.py
+Measurements: 10
+Algorithm A first time: 27.914 ms
+Algorithm A last time: 222.548 ms
+Mean advantage: 19.89%

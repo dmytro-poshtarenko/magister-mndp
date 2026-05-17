@@ -1,0 +1,7 @@
+source,target,label
+operator,system,creates missions and reviews telemetry
+system,drone,sends commands and receives telemetry
+system,weather,requests flight risk forecast
+system,maps,loads geofences and terrain data
+operator,auth,signs in
+system,emergency,publishes emergency alerts

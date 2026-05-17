@@ -1,0 +1,7 @@
+Research question: How does remote work influence perceived code review quality and team communication in software engineering teams?
+Question count: 12
+Question type counts: {'demographic': 3, 'likert': 7, 'open': 2}
+Leading question reviews: 3
+MSR repository: psf/requests
+MSR data source: git log
+MSR commit count: 250

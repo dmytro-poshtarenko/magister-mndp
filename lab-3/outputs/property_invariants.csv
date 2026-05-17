@@ -1,0 +1,6 @@
+invariant,meaning
+decode(encode(s)) == s,The encoded representation preserves data
+all counts > 0,Every run has a valid positive length
+sum(counts) == len(s),Runs describe exactly the original length
+run_count <= len(s),A non-empty string cannot have more runs than symbols
+encode(decode(encoded)) == encoded,Encoding is stable after decoding

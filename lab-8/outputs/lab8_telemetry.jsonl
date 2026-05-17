@@ -1,0 +1,2 @@
+{"duration_ms": 0.009, "error_type": "", "function": "search_items", "inputs": {"args_count": 1, "kwargs": {"limit": 3, "user_id": "sha256:6d894aa3ee80"}}, "memory_current_bytes": 136, "memory_peak_bytes": 288, "status": "success", "timestamp": 1778611310.2338428}
+{"duration_ms": 0.002, "error_type": "", "function": "process_order", "inputs": {"args_count": 1, "kwargs": {"amount": 250.0, "email": "sha256:6a6c26195c36"}}, "memory_current_bytes": 120, "memory_peak_bytes": 152, "status": "success", "timestamp": 1778611310.2340329}

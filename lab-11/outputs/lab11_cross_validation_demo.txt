@@ -1,0 +1,9 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-11/cross_validation.py
+Fold 1: MAE=10.786, RMSE=12.673
+Fold 2: MAE=14.762, RMSE=17.914
+Fold 3: MAE=13.052, RMSE=15.542
+Fold 4: MAE=12.565, RMSE=14.071
+Fold 5: MAE=9.082, RMSE=12.092
+Mean MAE: 12.049
+Std MAE: 1.951
+Stable: True

@@ -1,0 +1,6 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-11/validity_threats.py
+Comparison of Java and Python development speed with 10 second-year students. The observed result says that Python was faster.
+Construct Validity: Development speed is measured only as initial coding time.
+Internal Validity: Students may have different prior experience with Java and Python.
+Internal Validity: Tasks for both languages may not be equivalent in difficulty.
+External Validity: The sample includes only 10 second-year students.

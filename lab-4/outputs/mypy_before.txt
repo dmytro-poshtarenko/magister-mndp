@@ -1,0 +1,5 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python -m mypy lab-4/static_analysis_before.py
+lab-4/static_analysis_before.py:21: error: Argument 1 to "add_bonus" has incompatible type "int | None"; expected "int"  [arg-type]
+lab-4/static_analysis_before.py:22: error: Unsupported operand types for + ("str" and "int")  [operator]
+lab-4/static_analysis_before.py:29: error: Incompatible return value type (got "None", expected "float")  [return-value]
+Found 3 errors in 1 file (checked 1 source file)

@@ -1,0 +1,10 @@
+Original rows: 104
+Missing values before: 2
+Missing values after: 0
+Outliers removed: 2
+Cleaned rows: 102
+Selected test: Welch independent t-test
+Test p-value: 0.000000
+Reject H0: True
+Cohen's d: 1.339614
+Effect magnitude: large

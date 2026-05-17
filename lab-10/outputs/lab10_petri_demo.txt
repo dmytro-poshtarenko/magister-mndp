@@ -1,0 +1,3 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-10/petri_net.py
+enabled: ['Produce']
+marking: {'Buffer_Empty': 2, 'Buffer_Full': 1, 'Producer_Ready': 1}

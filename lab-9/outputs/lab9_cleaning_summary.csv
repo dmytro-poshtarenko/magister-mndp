@@ -1,0 +1,2 @@
+original_rows,missing_values_before,missing_values_after,imputed_values,outliers_removed,cleaned_rows
+104,2,0,2,2,102

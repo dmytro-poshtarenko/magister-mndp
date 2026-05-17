@@ -1,0 +1,4 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-6/little_law_model.py
+lambda=50.00 requests/s
+W=0.200 s
+L_theory=10.00 active requests

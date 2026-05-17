@@ -1,0 +1,7 @@
+identifier,name,element_type,description
+controller,Mission Controller,Component,Receives planning requests.
+optimizer,Route Optimizer,Component,Builds energy-aware routes.
+validator,No-Fly-Zone Validator,Component,Checks regulatory zones.
+repository,Mission Repository,Component,Persists mission drafts.
+weather_adapter,Weather Risk Adapter,Component,Normalizes forecasts.
+publisher,Command Publisher,Component,Publishes approved routes.

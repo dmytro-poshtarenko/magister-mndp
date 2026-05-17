@@ -1,0 +1,29 @@
+@startuml
+skinparam componentStyle rectangle
+title News Aggregator Component Diagram
+
+component "NewsAggregator" as Aggregator
+component "SourceFactory" as Factory
+component "RSSSource" as RSS
+component "SocialAPISource" as Social
+component "WebsiteSource" as Website
+interface "NewsSource" as INewsSource
+interface "DeduplicationStrategy" as IDedup
+interface "RankingStrategy" as IRanking
+component "UrlTitleDeduplicationStrategy" as UrlDedup
+component "KeywordRankingStrategy" as KeywordRanking
+component "AggregationObserver" as Observer
+database "Aggregated Feed" as Feed
+
+Factory ..> INewsSource : creates
+RSS ..|> INewsSource
+Social ..|> INewsSource
+Website ..|> INewsSource
+Aggregator --> INewsSource : fetch()
+Aggregator --> IDedup : apply()
+Aggregator --> IRanking : rank()
+UrlDedup ..|> IDedup
+KeywordRanking ..|> IRanking
+Aggregator --> Observer : emits events
+Aggregator --> Feed : produces
+@enduml

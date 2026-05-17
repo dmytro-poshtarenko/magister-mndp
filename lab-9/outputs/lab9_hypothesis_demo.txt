@@ -1,0 +1,7 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-9/hypothesis_testing.py
+Group A: Shapiro p=0.728280; normal=True
+Group B: Shapiro p=0.317985; normal=True
+Test: Welch independent t-test
+Statistic: 6.764720
+p-value: 0.000000
+The null hypothesis is rejected: the observed difference is statistically significant at alpha = 0.05.

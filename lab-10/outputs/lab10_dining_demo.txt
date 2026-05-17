@@ -1,0 +1,3 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-10/dining_philosophers.py
+Unsafe deadlock probability: 1.00
+Safe deadlock probability: 0.00

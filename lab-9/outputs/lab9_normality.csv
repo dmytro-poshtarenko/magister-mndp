@@ -1,0 +1,3 @@
+group,statistic,p_value,is_normal
+Group A,0.984251,0.728280,True
+Group B,0.973870,0.317985,True

@@ -1,0 +1,6 @@
+source,target,label
+controller,optimizer,requests route candidates
+optimizer,validator,validates route geometry
+optimizer,weather_adapter,requests weather risk
+controller,repository,saves mission
+controller,publisher,publishes approved mission

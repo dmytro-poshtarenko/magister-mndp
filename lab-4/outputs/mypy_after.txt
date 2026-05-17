@@ -1,0 +1,2 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python -m mypy lab-4/static_analysis_after.py
+Success: no issues found in 1 source file

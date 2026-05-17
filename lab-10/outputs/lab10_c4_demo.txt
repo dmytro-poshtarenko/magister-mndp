@@ -1,0 +1,5 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-10/c4_model.py
+Context: 7 elements, 6 relations
+Containers: 8 elements, 10 relations
+Components: 6 elements, 5 relations
+Bottlenecks: 4

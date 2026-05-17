@@ -1,0 +1,2 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python -m radon mi lab-2/news_aggregator.py -s
+lab-2/news_aggregator.py - A (33.98)

@@ -1,0 +1,4 @@
+identifier,biased_question,problem,neutral_question
+LQ-01,Do you agree that remote work obviously improves code review quality?,The wording suggests the expected answer and uses an evaluative adverb.,How do you evaluate code review quality in your current work format?
+LQ-02,Does your team waste time because remote communication is inefficient?,The wording assumes a negative cause before the respondent answers.,How often do communication delays affect code review completion time?
+LQ-03,Is office work better for discussing complex pull requests?,The question compares formats with an implied preferred answer.,"Which work format best supports discussion of complex pull requests, and why?"

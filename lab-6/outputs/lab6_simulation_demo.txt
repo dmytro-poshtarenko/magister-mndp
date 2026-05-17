@@ -1,0 +1,8 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-6/server_simulation.py
+requests=6171
+lambda_measured=51.425 requests/s
+W_measured=0.2005 s
+L_theory=10.000
+L_calc=10.308
+L_measured=10.217
+relative_error=0.0089

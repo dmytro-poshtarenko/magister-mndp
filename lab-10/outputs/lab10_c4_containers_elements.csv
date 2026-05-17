@@ -1,0 +1,9 @@
+identifier,name,element_type,description
+web,Web Dashboard,Web App,Mission planning UI.
+mobile,Mobile Field App,Mobile App,Field operator interface.
+gateway,API Gateway,Container,Single API entry point.
+planning,Mission Planning Service,Service,Builds safe routes.
+telemetry,Telemetry Ingestion Service,Service,Processes drone events.
+dispatcher,Command Dispatcher,Service,Sends commands to drones.
+broker,Message Broker,Infrastructure,Streams telemetry and commands.
+database,Fleet Database,Database,Stores missions and telemetry.

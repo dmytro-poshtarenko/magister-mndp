@@ -1,0 +1,6 @@
+Baseline output: 75.000
+Max throughput_factor change: 0.1333
+Max latency_penalty change: 0.1467
+Most sensitive parameter: latency_penalty
+Brittle: False
+Model output is more sensitive to latency_penalty because this parameter has a quadratic contribution.

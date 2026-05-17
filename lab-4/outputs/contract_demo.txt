@@ -1,0 +1,4 @@
+Valid deposit: balance=150.00
+deposit(-50): contract violation captured: ViolationError
+withdraw(250): contract violation captured: ViolationError
+invariant violation: contract violation captured: ViolationError

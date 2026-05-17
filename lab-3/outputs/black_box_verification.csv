@@ -1,0 +1,6 @@
+x,y,observed,hypothesis,matches
+5,8,15,15,True
+-7,4,-21,-21,True
+12,-6,20,20,True
+1024,511,3072,3072,True
+-100,-50,-68,-68,True

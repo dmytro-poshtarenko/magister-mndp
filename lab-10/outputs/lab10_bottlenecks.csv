@@ -1,0 +1,5 @@
+component,risk,research_direction
+Message Broker,Telemetry and command streams converge in one infrastructure component.,"Evaluate throughput, partitioning, and backpressure under peak drone load."
+Command Dispatcher,Delayed commands can affect flight safety and mission reliability.,"Study priority queues, retries, and idempotent command delivery."
+Route Optimizer,Route planning is CPU-heavy when weather and no-fly zones change.,Benchmark caching and parallel optimization strategies.
+Weather API,External forecast availability can block mission approval.,Design fallback forecasts and stale-data tolerance rules.

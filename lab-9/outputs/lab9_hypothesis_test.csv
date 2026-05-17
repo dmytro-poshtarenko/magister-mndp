@@ -1,0 +1,2 @@
+test_name,statistic,p_value,alpha,reject_h0,interpretation
+Welch independent t-test,6.764720,0.000000,0.05,True,The null hypothesis is rejected: the observed difference is statistically significant at alpha = 0.05.

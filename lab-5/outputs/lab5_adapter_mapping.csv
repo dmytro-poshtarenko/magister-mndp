@@ -1,0 +1,6 @@
+analogue,code_element
+European wall socket,EuropeanSocket target interface
+American plug,AmericanPlug adaptee
+Travel power adapter,PowerAdapter adapter
+Laptop charger,LaptopCharger client
+Voltage/interface conversion,provide_230v wraps provide_110v

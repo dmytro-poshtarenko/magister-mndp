@@ -1,0 +1,6 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-11/sensitivity_analysis.py
+Baseline output: 75.000
+Max throughput_factor change: 0.133
+Max latency_penalty change: 0.147
+Most sensitive parameter: latency_penalty
+Brittle: False

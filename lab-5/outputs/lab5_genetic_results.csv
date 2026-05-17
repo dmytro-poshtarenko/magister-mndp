@@ -1,0 +1,4 @@
+mutation_rate,seed,best,generations,final_fitness,solved
+0.02,100,HELLO WORLD,10,11,True
+0.10,101,HELLO WORLD,14,11,True
+0.35,102,HELLO WORLD,44,11,True

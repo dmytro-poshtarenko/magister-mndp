@@ -1,0 +1,8 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-9/data_cleaning.py
+original rows: 104
+missing before: 2
+missing after: 0
+outliers removed: 2
+cleaned rows: 102
+Group A mean after cleaning: 100.919
+Group B mean after cleaning: 89.679

@@ -1,0 +1,11 @@
+source,target,label
+web,gateway,uses HTTPS API
+mobile,gateway,uses HTTPS API
+gateway,planning,creates missions
+gateway,telemetry,queries telemetry
+planning,database,stores planned missions
+planning,broker,publishes approved mission
+broker,dispatcher,delivers command events
+dispatcher,broker,publishes command status
+telemetry,broker,subscribes to telemetry events
+telemetry,database,stores telemetry snapshots

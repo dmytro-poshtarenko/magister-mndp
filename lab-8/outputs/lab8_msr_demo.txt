@@ -1,0 +1,10 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-8/msr_analysis.py
+Repository: psf/requests
+Data source: git log
+Commit count: 250
+Top contributors:
+- Nate Prewitt: 105
+- dependabot[bot]: 37
+- Ian Stapleton Cordasco: 34
+- anupam-arista: 6
+- Thomas Grainger: 6

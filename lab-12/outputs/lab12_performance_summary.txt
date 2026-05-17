@@ -1,0 +1,6 @@
+First workload: 100
+Last workload: 1000
+First Algorithm A time: 27.914 ms
+Last Algorithm A time: 222.548 ms
+Relative growth: 7.973
+Mean advantage of Algorithm A: 19.89%

@@ -1,0 +1,8 @@
+identifier,name,element_type,description
+operator,Fleet Operator,Person,Plans missions and monitors drones.
+system,Drone Fleet Management System,System,Coordinates missions.
+drone,Autonomous Drones,External System,Execute flight commands.
+weather,Weather API,External System,Provides weather forecasts.
+maps,Map Provider,External System,Provides maps and no-fly zones.
+auth,Identity Provider,External System,Authenticates users.
+emergency,Emergency Notification Service,External System,Sends safety alerts.

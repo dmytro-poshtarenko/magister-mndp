@@ -1,0 +1,6 @@
+Mean MAE: 12.049
+Std MAE: 1.951
+Mean RMSE: 14.459
+Std RMSE: 2.100
+Stability threshold: 4.000
+Conclusion: results are stable

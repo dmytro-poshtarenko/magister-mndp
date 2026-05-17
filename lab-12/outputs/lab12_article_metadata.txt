@@ -1,0 +1,6 @@
+Validation of Algorithm Execution Time Measurements Under Increasing Computational Load
+Student of Software Engineering Master's Program
+Cherkasy State Technological University
+Keywords: software engineering, performance measurement, validation, scientific visualization
+
+Background/Objective: The study addresses the problem of presenting algorithm performance measurements in a form suitable for scientific communication. Methods: A reproducible experiment was designed to measure execution time under increasing computational load and to summarize the result in an IMRaD article draft. Results: The generated measurements show a consistent growth of execution time from 18.9 ms at the lowest load to 223.5 ms at the highest load. Conclusion: The resulting article draft demonstrates how structured abstracts, automated bibliography, and publication-ready plots improve the clarity and reproducibility of research reporting.

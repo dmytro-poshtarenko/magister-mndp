@@ -1,0 +1,4 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-5/genetic_password.py
+mutation=0.02; best='HELLO WORLD'; fitness=11; generations=10; solved=True
+mutation=0.10; best='HELLO WORLD'; fitness=11; generations=14; solved=True
+mutation=0.35; best='HELLO WORLD'; fitness=11; generations=44; solved=True

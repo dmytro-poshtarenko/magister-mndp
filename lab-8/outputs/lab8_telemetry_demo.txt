@@ -1,0 +1,2 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-8/telemetry_instrumentation.py
+telemetry records written: lab-8/outputs/lab8_telemetry.jsonl

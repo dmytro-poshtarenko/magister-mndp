@@ -1,0 +1,6 @@
+command,assertion,explanation
+Before execution,{x = A ∧ y = B},Initial precondition fixes the symbolic original values.
+t = x,{t = A ∧ x = A ∧ y = B},Assignment axiom: t receives the old value of x.
+x = y,{t = A ∧ x = B ∧ y = B},"x receives the old value of y, while t still stores A."
+y = t,{t = A ∧ x = B ∧ y = A},y receives the saved value from t.
+After execution,{x = B ∧ y = A},The temporary variable can be ignored; the postcondition holds.

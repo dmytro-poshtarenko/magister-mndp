@@ -1,0 +1,4 @@
+Unsafe deadlock probability: 1.0000
+Safe deadlock probability: 0.0000
+Forced trace length: 5
+Safe trace length: 10

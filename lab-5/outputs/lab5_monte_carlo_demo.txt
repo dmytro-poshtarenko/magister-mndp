@@ -1,0 +1,4 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-5/monte_carlo_pi.py
+N=1000; inside=808; pi=3.232000; error=0.090407
+N=10000; inside=7865; pi=3.146000; error=0.004407
+N=100000; inside=78358; pi=3.134320; error=0.007273

@@ -1,0 +1,6 @@
+$ /Users/dmytro-poshtarenko/WebstormProjects/magister-mndp/.venv/bin/python lab-9/effect_size.py
+Mean A: 100.919
+Mean B: 89.679
+Pooled SD: 8.390
+Cohen's d: 1.340
+Magnitude: large

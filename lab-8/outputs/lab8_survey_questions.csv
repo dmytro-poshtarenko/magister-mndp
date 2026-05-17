@@ -1,0 +1,13 @@
+identifier,text,question_type,purpose,scale
+Q01,How many years of professional software development experience do you have?,demographic,Segment responses by seniority.,"single choice: <1, 1-3, 4-6, 7-10, >10 years"
+Q02,What is your primary role in the team?,demographic,Segment responses by role.,"single choice: developer, QA, team lead, product, other"
+Q03,Which work format describes your current team?,demographic,"Compare remote, hybrid, and office teams.","single choice: remote, hybrid, office-first"
+Q04,Code review feedback is delivered within an acceptable time in my team.,likert,Measure perceived review timeliness.,1 - strongly disagree; 2 - disagree; 3 - neutral; 4 - agree; 5 - strongly agree
+Q05,Remote work makes it easier to focus on reviewing code carefully.,likert,Measure perceived focus during review.,1 - strongly disagree; 2 - disagree; 3 - neutral; 4 - agree; 5 - strongly agree
+Q06,Important architectural concerns are discussed clearly during remote reviews.,likert,Measure communication quality for complex review topics.,1 - strongly disagree; 2 - disagree; 3 - neutral; 4 - agree; 5 - strongly agree
+Q07,I receive enough context to understand the purpose of pull requests.,likert,Measure contextual completeness.,1 - strongly disagree; 2 - disagree; 3 - neutral; 4 - agree; 5 - strongly agree
+Q08,Remote communication delays cause unresolved questions in code review.,likert,Measure a negative communication effect.,1 - strongly disagree; 2 - disagree; 3 - neutral; 4 - agree; 5 - strongly agree
+Q09,Review quality is more consistent when review rules are documented.,likert,Measure the influence of explicit process rules.,1 - strongly disagree; 2 - disagree; 3 - neutral; 4 - agree; 5 - strongly agree
+Q10,Remote code review helps distribute expertise across the team.,likert,Measure knowledge-sharing perception.,1 - strongly disagree; 2 - disagree; 3 - neutral; 4 - agree; 5 - strongly agree
+Q11,What is the most useful practice that improves code review in remote work?,open,Collect qualitative improvement ideas.,free text
+Q12,What is the main communication problem you observe during remote reviews?,open,Collect qualitative problem descriptions.,free text
